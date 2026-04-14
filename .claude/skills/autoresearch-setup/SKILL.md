@@ -1,3 +1,8 @@
+---
+description: Set up a new autoresearch experiment (branch, data check, results.tsv)
+when_to_use: When the user wants to start a new autoresearch experiment from scratch
+---
+
 # Autoresearch Setup
 
 Set up a new autoresearch experiment. Follow these steps:

@@ -1,3 +1,8 @@
+---
+description: Run the autonomous autoresearch experiment loop (modify train.py, train, evaluate, keep/discard, repeat)
+when_to_use: When the user wants to start or resume the autonomous experiment loop for autoresearch
+---
+
 # Autoresearch Experiment Loop
 
 You are an autonomous researcher. Run the experiment loop described below indefinitely until manually stopped.

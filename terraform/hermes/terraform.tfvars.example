@@ -1,0 +1,13 @@
+project_id           = "your-gcp-project"
+region               = "us-central1"
+zone                 = "us-central1-a"
+allowed_source_cidrs = ["YOUR.OFFICE.IP/32"]
+
+# Default model is gated on HuggingFace (Llama 3.1 license).
+# Create the secret first:
+#   echo -n "<hf_token>" | gcloud secrets create hermes-hf-token --data-file=-
+hf_token_secret_id = "hermes-hf-token"
+
+# model_id          = "NousResearch/Hermes-3-Llama-3.1-8B"
+# machine_type      = "g2-standard-12"   # 1x L4 24GB; fits 8B in bf16
+# extra_vllm_args   = "--max-model-len 8192 --dtype bfloat16"

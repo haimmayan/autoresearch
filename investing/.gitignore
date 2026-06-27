@@ -1,0 +1,10 @@
+# Your private book: generated research, theses, logs. Templates and examples are tracked;
+# your actual holdings and analyses are not.
+reports/
+theses/
+logs/
+*.local.md
+
+# Python
+__pycache__/
+*.pyc

@@ -17,17 +17,18 @@ your own machine.
    ```
    (Or if you already have it: `git pull`.)
 
-2. **Launch it.** In Finder, open `investing/app/` and **double-click `Compounder.app`**.
+2. **Put it wherever you like.** `Compounder.app` is **fully self-contained** — it carries the
+   tools and reports inside the bundle, so you can **drag it to your Desktop, into Applications,
+   or onto the Dock**. It no longer needs to stay inside the repo.
+
+3. **Launch it.** Double-click `Compounder.app` (in `investing/app/`, or wherever you moved it).
    - A Terminal window opens showing the address, and your browser opens the dashboard.
    - First time only: if macOS says *"unidentified developer"*, **right-click `Compounder.app` → Open → Open**. (This only happens if you downloaded a ZIP; a `git clone` won't trip it.)
 
-3. **Put it on your Desktop / Dock:**
-   - **Dock:** drag `Compounder.app` onto the Dock. Done — click it anytime.
-   - **Desktop:** right-click `Compounder.app` → **Make Alias**, then drag the alias to your Desktop.
-   - ⚠️ Keep the *original* `Compounder.app` inside `investing/app/` — that's how it finds the
-     tools and reports. The Dock item / Desktop alias points back to it.
-
 The custom icon is already built in (`Contents/Resources/AppIcon.icns`) — no setup needed.
+
+> **Self-contained snapshot:** the app bundles a copy of the reports as of download time. The
+> canonical, always-current framework lives in the repo; re-download to refresh the app's copy.
 
 ## Using it
 - **Reports** tab — click any report to read it, nicely formatted.

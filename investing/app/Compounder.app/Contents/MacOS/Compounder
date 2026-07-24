@@ -1,0 +1,11 @@
+#!/bin/bash
+# Compounder.app launcher. Opens a Terminal window running the offline dashboard,
+# so you can see the URL and press Ctrl-C to stop it. The heavy lifting lives in
+# ../../../run_dashboard.command (kept outside the bundle so it's easy to read/edit).
+DIR="$(cd "$(dirname "$0")" && pwd)"
+CMD="$DIR/../../../run_dashboard.command"
+if [ ! -f "$CMD" ]; then
+  osascript -e 'display dialog "Compounder is missing run_dashboard.command. Keep Compounder.app inside the repo (investing/app/)." buttons {"OK"} default button "OK" with icon caution'
+  exit 1
+fi
+open -a Terminal "$CMD"

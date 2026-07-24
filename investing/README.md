@@ -58,6 +58,13 @@ Then point Claude at a skill:
 > "Convene the **research-team** on ASML."
 > "**funnel** this watchlist down to a shortlist."
 
+### Desktop app (macOS)
+
+Want a clickable, fully-offline dashboard to read the reports and run the valuation tools?
+Double-click `investing/app/Compounder.app` (or `investing/app/run_dashboard.command`). It opens
+a local web app at `http://127.0.0.1:8765` — no AI, no network, standard-library Python only.
+See [`app/README.md`](app/README.md) for the "add to Dock/Desktop" steps.
+
 ### Install as Claude Code skills (optional)
 
 To invoke the skills as `/deep-dive`, `/research-team`, etc., symlink them into the repo's
